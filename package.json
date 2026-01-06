@@ -1,0 +1,20 @@
+{
+  "name": "introtobackend",
+  "version": "1.0.0",
+  "description": "A tutorial for intro to backend ",
+  "homepage": "https://github.com/basilkhan1250/introToBackend#readme",
+  "bugs": {
+    "url": "https://github.com/basilkhan1250/introToBackend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/basilkhan1250/introToBackend.git"
+  },
+  "license": "ISC",
+  "author": "Basil",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
