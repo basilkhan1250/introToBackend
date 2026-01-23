@@ -1,5 +1,6 @@
 const express = require("express");
 const cors = require("cors");
+const { route } = require("./routes/userRoutes");
 
 const app = express();
 const PORT = 5000;
@@ -8,9 +9,14 @@ const PORT = 5000;
 app.use(cors());
 app.use(express.json());
 
+
+// routes
+const userRoutes = require("./routes/userRoutes")
+app.use("/api", userRoutes);
+
 // test route
 app.get("/api/hello", (req, res) => {
-  res.json({ message: "Hello from backend 🚀" });
+  res.send("Hello from backend 🚀");
 });
 
 app.listen(PORT, () => {
