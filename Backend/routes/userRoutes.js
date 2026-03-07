@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router();
 
-const { getHello } = require("../controllers/userController");
+const { getHello } = require("../controllers/userControllers");
 
 // GET route
 router.get("/hello", getHello);
