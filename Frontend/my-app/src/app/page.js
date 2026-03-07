@@ -8,6 +8,7 @@ export default function Home() {
     fetch("http://localhost:5000/api/hello")
       .then(res => res.json())
       .then(data => setMessage(data.message));
+    console.log(data.message)
   }, []);
 
   return (

@@ -15,7 +15,7 @@ const userRoutes = require("./routes/userRoutes")
 app.use("/api", userRoutes);
 
 // test route
-app.get("/api/hello", (req, res) => {
+app.get("/", (req, res) => {
   res.send("Hello from backend 🚀");
 });
 
